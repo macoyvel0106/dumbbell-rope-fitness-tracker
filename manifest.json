@@ -1,0 +1,18 @@
+{
+  "name": "Dumbbell & Rope Fitness Tracker",
+  "short_name": "Workout Tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f9",
+  "theme_color": "#17324d",
+  "description": "Daily dumbbell and jump rope workout checklist.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
