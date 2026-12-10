@@ -1,66 +1,28 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17324d">
-  <meta name="description" content="A weekly dumbbell and jump rope workout checklist.">
-  <title>Dumbbell & Rope Fitness Tracker</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17324d"><meta name="description" content="Weekly dumbbell and jump rope workout checklist.">
+<title>Dumbbell & Rope Fitness Tracker</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand-mark">DR</div>
-    <div><strong>Dumbbell & Rope</strong><span>FITNESS TRACKER</span></div>
-    <button id="installHelp" class="install-btn" title="Install help">＋</button>
-  </header>
-  <main>
-    <section class="hero">
-      <p class="eyebrow">YOUR WEEKLY TRAINING PLAN</p>
-      <h1>Show up.<br><em>Get stronger.</em></h1>
-      <p class="hero-sub">10 kg dumbbells · Jump rope · Intermediate</p>
-      <div class="week-card">
-        <div class="week-top"><span id="weekStart">This week</span><strong id="weekCount">0/7</strong></div>
-        <div class="progress-track"><div id="weekBar" class="progress-fill"></div></div>
-        <div class="week-bottom"><span id="weekCaption">0 activities checked</span><b id="weekPercent">0%</b></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-heading"><div><p class="eyebrow">YOUR SCHEDULE</p><h2>Pick a day</h2></div><button id="todayBtn" class="text-btn">Go to today ↗</button></div>
-      <nav id="dayTabs" class="day-tabs" aria-label="Workout days"></nav>
-    </section>
-
-    <section class="workout-card">
-      <div class="workout-head">
-        <div><p class="eyebrow">DAILY CHECKLIST</p><h2 id="dayTitle">Workout</h2><p id="dayMeta" class="day-meta"></p></div>
-        <div class="day-score" id="dayCount">0/0 done</div>
-      </div>
-      <div class="day-progress"><div id="dayBar"></div></div>
-      <div id="exerciseList" class="exercise-list"></div>
-      <p id="dayDone" class="day-message">Check off each activity as you complete it.</p>
-    </section>
-
-    <section class="tips-card">
-      <div class="tip-icon">✦</div>
-      <div><h3>Quick training reminders</h3>
-        <p>Warm up for 5–8 minutes. Rest 60–90 seconds between strength sets. Keep every rep controlled and stop if you feel sharp pain, dizziness or unusual discomfort.</p>
-      </div>
-    </section>
-
-    <section class="actions">
-      <button id="resetBtn" class="reset-btn">↻ Reset this week's checkmarks</button>
-      <p>Progress is saved automatically on this device.</p>
-    </section>
-  </main>
-  <footer>BUILT FOR CONSISTENCY <span>•</span> ONE DAY AT A TIME</footer>
-  <script src="app.js"></script>
-  <script>
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
-    }
-  </script>
-</body>
-</html>
+<header class="topbar"><div class="brand-mark">DR</div><div><strong>Dumbbell & Rope</strong><span>FITNESS TRACKER</span></div><button id="installHelp" class="install-btn">＋</button></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR WEEKLY TRAINING PLAN</p><h1>Show up.<br><em>Get stronger.</em></h1>
+<p class="hero-sub">10 kg dumbbells · Jump rope · Intermediate</p>
+<div class="week-card"><div class="week-top"><span id="weekStart">This week</span><strong id="weekCount">0/6</strong></div>
+<div class="progress-track"><div id="weekBar" class="progress-fill"></div></div>
+<div class="week-bottom"><span id="weekCaption">0 activities checked</span><b id="weekPercent">0%</b></div></div></section>
+<section class="section"><div class="section-heading"><div><p class="eyebrow">YOUR SCHEDULE</p><h2>Pick a day</h2></div>
+<div class="heading-actions"><button id="reportBtn" class="text-btn">Weekly report ↗</button><button id="todayBtn" class="text-btn">Today ↗</button></div></div>
+<nav id="dayTabs" class="day-tabs" aria-label="Workout days"></nav></section>
+<section class="workout-card"><div class="workout-head"><div><p class="eyebrow">DAILY CHECKLIST</p><h2 id="dayTitle">Workout</h2><p id="dayMeta" class="day-meta"></p></div><div class="day-score" id="dayCount">0/0 done</div></div>
+<div class="day-progress"><div id="dayBar"></div></div><div id="exerciseList" class="exercise-list"></div><p id="dayDone" class="day-message">Check off each activity as you complete it.</p></section>
+<section class="tips-card"><div class="tip-icon">✦</div><div><h3>Daily minimum: 4 activities</h3><p>Check off at least four activities each training day. Sunday is your planned rest day and is exempt. Warm up first, use controlled form, and adjust any 10 kg movement that feels too heavy.</p></div></section>
+<section class="actions"><button id="resetBtn" class="reset-btn">↻ Reset this week's checkmarks</button><p>Progress and reports are saved on this device.</p></section>
+</main>
+<dialog id="reportDialog" class="report-dialog"><div class="report-header"><div><p class="eyebrow">WEEKLY PERFORMANCE</p><h2 id="reportTitle">Weekly report</h2><p id="reportWeek" class="day-meta"></p></div><button id="closeReport" class="close-report" aria-label="Close report">×</button></div><div id="reportContent"></div></dialog>
+<footer>BUILT FOR CONSISTENCY <span>•</span> ONE DAY AT A TIME</footer>
+<script src="app.js"></script><script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
+</body></html>
